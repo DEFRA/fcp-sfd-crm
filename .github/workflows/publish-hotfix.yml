@@ -37,7 +37,7 @@ jobs:
           docker compose -f compose.yaml -f compose.test.yaml run --rm "fcp-sfd-crm"
 
       - name: Publish Hot Fix
-        uses: DEFRA/cdp-build-action/build-hotfix@54ced5c5344c8b9620561a1628fe8f3d858e9871 # main
+        uses: DEFRA/cdp-build-action/build-hotfix@e48f64a5c90fe53773bce0bd5d8195fbd19aae95 # main
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
