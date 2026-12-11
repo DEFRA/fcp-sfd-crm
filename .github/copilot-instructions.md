@@ -54,7 +54,7 @@ Start with debugger enabled:
 npm run start:debug
 ```
 
-Debug port: 9232
+Debug port: 9232 on the host (localhost only; container 9229). `start:*:docker` scripts are container-only
 
 ### Docker
 

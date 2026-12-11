@@ -253,7 +253,7 @@ Start in debug mode:
 npm run docker:debug
 ```
 
-Debug port: `9232`. Attach via VS Code or Chrome DevTools.
+Debug port: `127.0.0.1:9232` (localhost only; the inspector has no authentication). Attach via VS Code or Chrome DevTools. The `start:*:docker` scripts are container-only; never bind the inspector to `0.0.0.0` on the host.
 
 ## Testing
 

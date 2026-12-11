@@ -19,7 +19,7 @@ services:
       - .env
     environment:
       PORT: 3009
-      PORT_DEBUG: 9232
+      PORT_DEBUG: 9229
       NODE_ENV: development
       MONGO_URI: mongodb://mongodb:27017/
       CRM_AUTH_ENDPOINT: ${CRM_AUTH_ENDPOINT}
