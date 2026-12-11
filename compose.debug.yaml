@@ -1,7 +1,8 @@
-
 services:
   fcp-sfd-crm:
-    command: npm run start:debug
+    command: npm run start:debug:docker
+    ports:
+      - "127.0.0.1:9232:9229"
 
 networks:
   fcp-sfd:

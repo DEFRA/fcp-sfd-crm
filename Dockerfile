@@ -15,7 +15,7 @@ COPY --chown=node:node package*.json ./
 RUN npm install --allow-git=all
 COPY --chown=node:node . .
 
-CMD [ "npm", "run", "start:watch" ]
+CMD [ "npm", "run", "start:watch:docker" ]
 
 FROM defradigital/node:${PARENT_VERSION} AS production
 ARG PARENT_VERSION
