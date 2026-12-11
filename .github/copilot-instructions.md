@@ -54,7 +54,7 @@ Start with debugger enabled:
 npm run start:debug
 ```
 
-Debug port: 9232 on the host (localhost only; container 9229). `start:*:docker` scripts are container-only
+Debug ports: native `npm run start:watch` / `npm run start:debug` use `127.0.0.1:9229`; Docker `npm run docker:debug` publishes `127.0.0.1:9232` (container `9229`). `start:*:docker` scripts are container-only
 
 ### Docker
 
@@ -196,8 +196,8 @@ Create a `.env` file from `.env.example`. Key variables:
 - Include correlation ID in message metadata for tracing
 
 ### Debugging
-1. Start with `npm run start:debug` or `npm run docker:debug`
-2. Attach debugger to localhost:9232 (VS Code/Chrome DevTools)
+1. Start with `npm run start:debug` for native debugging or `npm run docker:debug` for Docker debugging
+2. Attach native debugging to `localhost:9229`; attach Docker debugging to `localhost:9232` (VS Code/Chrome DevTools)
 3. File watching uses Node's built-in `--watch-path=src`
 
 
